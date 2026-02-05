@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Very Important Question 😏</title>
+  <style>
+    body {
+      height:100vh; display:flex; align-items:center; justify-content:center;
+      font-family: Arial; background:#222; color:white; text-align:center;
+    }
+    button {
+      padding:12px 25px; font-size:18px; border:none; border-radius:20px;
+      margin:10px; cursor:pointer;
+    }
+    #no { position:absolute; background:#ff4757; color:white; }
+    #yes { background:#2ed573; color:black; }
+  </style>
+</head>
+<body>
+
+<div>
+  <h1>Do you agree you owe me chai? ☕😌</h1>
+  <button id="yes" onclick="alert('Good choice 😎 Pay up!')">YES</button>
+  <button id="no" onmouseover="run()">NO</button>
+</div>
+
+<script>
+function run() {
+  no.style.left = Math.random()*80 + "%";
+  no.style.top = Math.random()*80 + "%";
+}
+</script>
+
+</body>
+</html>
